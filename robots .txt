@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://kaoutharelazzab.github.io/sitemap.xml
